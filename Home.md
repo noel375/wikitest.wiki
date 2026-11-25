@@ -20,4 +20,4 @@ Link: https://gist.github.com/noel375/135fdb6fa19b158c80f229f5a311b14e
 
 ## Bild aus dem Gist
 
-![Mein Bild](https://gist.github.com/noel375/135fdb6fa19b158c80f229f5a311b14e#file-bild.jpg)
+![Mein Bild](https://gist.githubusercontent.com/noel375/135fdb6fa19b158c80f229f5a311b14e/raw/bild.jpg)
