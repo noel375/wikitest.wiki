@@ -1,1 +1,3 @@
-Welcome to the wikitest wiki!
+# Mein Wikitest
+
+Diese Wiki ist eine Übunng für das ZLI.
